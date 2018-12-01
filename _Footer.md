@@ -1,1 +1,1 @@
-[My Blog](https://github.io/david-rushton)
+[blog](https://david-rushton.github.io/)
